@@ -1,0 +1,41 @@
+id,text,intent,language,reviewed,notes
+1,how many leave days do i have left,leave_balance,en,no,
+2,hw much leave do i hav,leave_balance,en,no,typo style
+3,pls check my leave balance,leave_balance,en,no,
+4,ngicela ukwazi ukuthi leave yami isele malini,leave_balance,mixed,no,check isiZulu wording
+5,amalanga ami e-leave asele mangaki,leave_balance,mixed,no,check isiZulu wording
+6,i want to take leave on 20 december,leave_request,en,no,
+7,can i get off next friday for a funeral,leave_request,en,no,
+8,need leave 3 days end of month,leave_request,en,no,
+9,ngifuna ukuthatha ikhefu ngomhla ka-20,leave_request,zu,no,check isiZulu wording
+10,ngicela i-leave ngoLwesihlanu,leave_request,mixed,no,check isiZulu wording
+11,im sick cant come to work today,sick_report,en,no,
+12,my child is sick in hospital i wont make it,sick_report,en,no,family sickness - still sick_report?
+13,feeling very ill booked off by doctor,sick_report,en,no,
+14,ngiyagula angeke ngikwazi ukuza emsebenzini namuhla,sick_report,zu,no,check isiZulu wording
+15,ngiyagula ngisesibhedlela,sick_report,zu,no,check isiZulu wording
+16,send me my march payslip,payslip_request,en,no,
+17,where can i get my payslip,payslip_request,en,no,
+18,i need payslip for the bank,payslip_request,en,no,
+19,ngicela i-payslip yami yangoMashi,payslip_request,mixed,no,check isiZulu wording
+20,ngidinga i-payslip yokugcina,payslip_request,mixed,no,check isiZulu wording
+21,my pay is short this month why,pay_query,en,no,
+22,when do we get paid,pay_query,en,no,
+23,they didnt pay my overtime,pay_query,en,no,
+24,imali yami ishoda kule nyanga,pay_query,zu,no,check isiZulu wording
+25,siholela nini,pay_query,zu,no,check isiZulu wording
+26,what time do i start tomorrow,shift_query,en,no,
+27,can i swap my sunday shift with thabo,shift_query,en,no,
+28,am i working this weekend,shift_query,en,no,
+29,ngisebenza nini kusasa,shift_query,zu,no,check isiZulu wording
+30,ishift yami ingashintshwa ngoLwesihlanu,shift_query,mixed,no,check isiZulu wording
+31,hello,other,en,no,
+32,thanks,other,en,no,
+33,who is my manager,other,en,no,
+34,sawubona,other,zu,no,
+35,ngiyabonga kakhulu,other,zu,no,
+36,i have a problem,other,en,no,too vague - see rule 4
+37,hi how much leave do i have,leave_balance,en,no,rule 3
+38,im sick can i use my leave,sick_report,en,no,rule 1
+39,my pay is wrong send me the payslip,pay_query,en,no,rule 2
+40,sawubona ngicela ukwazi ukuthi ngisebenza nini ngeSonto,shift_query,zu,no,check isiZulu wording
