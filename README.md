@@ -14,7 +14,9 @@ language, instead of reporting one overall score.
       7 intents, English / isiZulu / mixed. Generated with Claude; review of
       the isiZulu wording and a human-written test set are still to do.
 - [ ] Stage 2 - baseline vs fine-tuned multilingual model
-      (baseline done: `results/baseline.md`; fine-tuned model to do)
+      First run: char TF-IDF 96% vs fine-tuned AfroXLMR 89% on the test set
+      (`results/`). AfroXLMR was still improving when training stopped at
+      8 epochs, so this is not a final verdict.
 - [ ] Stage 3 - evaluation per language + confidence threshold for handover
 - [ ] Stage 4 - chat bot with fake payroll data
 

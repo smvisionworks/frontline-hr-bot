@@ -77,7 +77,8 @@ def report(results, n_train, n_test):
         langs = " | ".join(
             f"{r['by_lang'][l][0] / r['by_lang'][l][1]:.0%} ({r['by_lang'][l][0]}/{r['by_lang'][l][1]})"
             for l in LANGS)
-        out.append(f"| {r['name']} | {r['cv'][0]:.2f} ± {r['cv'][1]:.2f} | "
+        cv = f"{r['cv'][0]:.2f} ± {r['cv'][1]:.2f}" if r["cv"] else "not run"
+        out.append(f"| {r['name']} | {cv} | "
                    f"{r['acc']:.0%} | {r['f1']:.2f} | {langs} |")
     out += ["", "Small test set warning: with ~16 isiZulu test messages, ONE mistake "
             "moves the isiZulu score by about 6 points.", ""]
