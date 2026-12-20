@@ -1,0 +1,38 @@
+{
+  "_note": "All people, numbers and amounts here are invented for testing.",
+  "payday": "2026-12-23",
+  "workers": {
+    "0710000001": {
+      "name": "Thandiwe", "surname": "Ndlovu", "employee_no": "EMP-1041",
+      "role": "Cleaner", "site": "Richards Bay Mall",
+      "leave": {"annual": 9, "sick": 22, "family": 3},
+      "shift": {"days": [0, 1, 2, 3, 4], "start": "06:00", "end": "14:00"},
+      "last_pay": {"month": "November 2026", "date": "2026-11-25", "gross": 5480.00,
+                   "deductions": {"UIF": 54.80, "Funeral cover": 120.00}}
+    },
+    "0710000002": {
+      "name": "Sipho", "surname": "Mkhize", "employee_no": "EMP-2213",
+      "role": "Security officer", "site": "Empangeni Depot",
+      "leave": {"annual": 2, "sick": 15, "family": 1},
+      "shift": {"days": [3, 4, 5, 6], "start": "18:00", "end": "06:00"},
+      "last_pay": {"month": "November 2026", "date": "2026-11-25", "gross": 7120.00,
+                   "deductions": {"UIF": 71.20, "Uniform": 150.00}}
+    },
+    "0710000003": {
+      "name": "Lerato", "surname": "Mokoena", "employee_no": "EMP-3307",
+      "role": "Cook", "site": "Meerensee Kitchen",
+      "leave": {"annual": 14, "sick": 30, "family": 3},
+      "shift": {"days": [1, 2, 4, 5, 6], "start": "10:00", "end": "19:00"},
+      "last_pay": {"month": "November 2026", "date": "2026-11-25", "gross": 6250.00,
+                   "deductions": {"UIF": 62.50}}
+    },
+    "0710000004": {
+      "name": "Johan", "surname": "van Wyk", "employee_no": "EMP-4120",
+      "role": "Driver", "site": "KwaMbonambi Yard",
+      "leave": {"annual": 0, "sick": 8, "family": 2},
+      "shift": {"days": [0, 1, 2, 3, 4, 5], "start": "05:00", "end": "13:00"},
+      "last_pay": {"month": "November 2026", "date": "2026-11-25", "gross": 8900.00,
+                   "deductions": {"UIF": 89.00, "PAYE": 310.00, "Loan repayment": 500.00}}
+    }
+  }
+}

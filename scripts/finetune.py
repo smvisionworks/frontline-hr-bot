@@ -1,4 +1,4 @@
-"""Stage 2b: fine-tune AfroXLMR-base (a multilingual transformer that saw
+﻿"""Stage 2b: fine-tune AfroXLMR-base (a multilingual transformer that saw
 isiZulu in pre-training) on the intent data, and evaluate it exactly like
 the baseline so the numbers are comparable.
 
@@ -8,7 +8,7 @@ know that "iholo" and "salary" mean similar things even if our data never
 pairs them. The question is whether that helps on 300 examples, or whether
 a 270M-parameter model just memorises them.
 
-Usage:  .venv\\Scripts\\python scripts/finetune.py
+Usage:  .venv\\Scripts\\python scripts/finetune.py [epochs]
 Writes: results/finetune.md and models/afroxlmr/
 """
 import random
@@ -26,7 +26,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from baseline import LANGS, load, report  # noqa: E402
 
 MODEL = "Davlan/afro-xlmr-base"
-EPOCHS = 8
+EPOCHS = int(sys.argv[1]) if len(sys.argv) > 1 else 8
 BATCH = 16
 LR = 3e-5
 MAX_LEN = 48
@@ -107,13 +107,13 @@ def main():
     }
 
     Path("models").mkdir(exist_ok=True)
-    model.save_pretrained("models/afroxlmr"); tok.save_pretrained("models/afroxlmr")
+    model.save_pretrained(f"models/afroxlmr_e{EPOCHS}"); tok.save_pretrained(f"models/afroxlmr_e{EPOCHS}")
     Path("results").mkdir(exist_ok=True)
     text = report([result], len(X_train), len(X_test)).replace(
         "# Stage 2 baseline results", "# Stage 2 fine-tuned AfroXLMR results")
     text += (f"\nSettings: {EPOCHS} epochs, batch {BATCH}, lr {LR}, seed {SEED}, "
              f"CPU training time {time.time() - start:.0f}s.\n")
-    Path("results/finetune.md").write_text(text, encoding="utf-8")
+    Path(f"results/finetune_e{EPOCHS}.md").write_text(text, encoding="utf-8")
     print(text)
 
 
