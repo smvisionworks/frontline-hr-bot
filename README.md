@@ -14,6 +14,7 @@ language, instead of reporting one overall score.
       7 intents, English / isiZulu / mixed. Generated with Claude; review of
       the isiZulu wording and a human-written test set are still to do.
 - [ ] Stage 2 - baseline vs fine-tuned multilingual model
+      (baseline done: `results/baseline.md`; fine-tuned model to do)
 - [ ] Stage 3 - evaluation per language + confidence threshold for handover
 - [ ] Stage 4 - chat bot with fake payroll data
 
