@@ -34,10 +34,15 @@ fired; the panel on the right is the HR inbox.
 - **Character n-grams beat whole words on isiZulu.** isiZulu glues prefixes
   onto stems (`i-payslip`, `ishifti`, `ngoLwesihlanu`), so whole-word
   features miss variants that character pieces still match.
-- **A 1 MB character model beat a 270M-parameter multilingual transformer**
-  on 300 examples (96% vs 89% on the test set after 8 epochs; a 15-epoch
-  rerun is in `results/`). It is also instant on a CPU, which matters for a
-  bot running on a cheap server.
+- **A 1 MB character model matched a 270M-parameter multilingual
+  transformer** on 300 examples: 96% vs 94% on the test set after 15 epochs
+  (89% after 8). That gap is one message out of 70, so it's a tie, but the
+  small model trains in a second and answers instantly on a CPU; AfroXLMR
+  took 39 minutes to train.
+- **The transformer is confidently wrong.** AfroXLMR said "ngicela ukushintsha
+  ishifti" was `other` with 98% confidence. The character model's mistakes
+  had low confidence, so a handover threshold catches them. For a bot that
+  hands uncertain messages to HR, that calibration matters more than 2%.
 - **The most dangerous mistake was confident.** "My son is sick" was labelled
   `sick_report` with 73% confidence, but it is family responsibility leave
   under the BCEA. A confidence threshold can't catch that, so it's a rule.
